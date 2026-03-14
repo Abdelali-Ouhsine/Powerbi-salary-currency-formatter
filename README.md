@@ -12,8 +12,7 @@ This project demonstrates how to:
 - Display salaries as formatted currency in reports and dashboards
 - Build reusable Power Query steps and DAX measures for HR/payroll use cases
 
-## 🛠️ Tools Used
-
+## 🛠️ Tools Used 
 - Power BI Desktop
 - Power Query (M Language)
 - DAX (Data Analysis Expressions)
